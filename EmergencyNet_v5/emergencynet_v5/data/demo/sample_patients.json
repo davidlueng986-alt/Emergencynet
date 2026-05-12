@@ -1,0 +1,288 @@
+[
+  {
+    "patient_id": "P001",
+    "walking": true,
+    "age": 40,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "absent",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Apneic after airway repositioning.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P002",
+    "walking": false,
+    "age": 35,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "rapid_weak",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [
+      "bleeding"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Severe leg laceration, RR 36.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P003",
+    "walking": false,
+    "age": 55,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "absent",
+    "mental_status": "confused_drowsy",
+    "pain_response": "pain",
+    "injury_types": [
+      "fracture"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Crush to pelvis, no radial pulse.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P004",
+    "walking": false,
+    "age": 22,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "unresponsive",
+    "pain_response": "pain",
+    "injury_types": [
+      "head_trauma"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Found unconscious near wall collapse.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P005",
+    "walking": false,
+    "age": 35,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [
+      "entrapped"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": 45,
+    "notes": "Trapped under beam ~45 min, dark urine.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P006",
+    "walking": true,
+    "age": 29,
+    "special_markers": [
+      "pregnant"
+    ],
+    "preg_symptoms": [
+      "vaginal_bleeding",
+      "decreased_fetal_movement"
+    ],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Pregnant 28w, vaginal bleeding after fall.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P007",
+    "walking": true,
+    "age": 42,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [
+      "burn"
+    ],
+    "burn_location": [
+      "face"
+    ],
+    "airway_signs": [
+      "soot",
+      "hoarse_voice"
+    ],
+    "entrapment_min": null,
+    "notes": "Tanker fire, hoarse voice, soot in nostrils.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P008",
+    "walking": true,
+    "age": 33,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [
+      "explosion"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Standing 8m from blast, currently asymptomatic.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P009",
+    "walking": false,
+    "age": 45,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [
+      "fracture"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Closed femur fracture, alert, stable.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P010",
+    "walking": true,
+    "age": 27,
+    "special_markers": [],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [
+      "bleeding"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Lacerated forearm, walking, alert.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P011",
+    "walking": true,
+    "age": 72,
+    "special_markers": [
+      "elderly_over_65"
+    ],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": null,
+    "pulse_radial": "strong",
+    "mental_status": "confused_drowsy",
+    "pain_response": "pain",
+    "injury_types": [
+      "head_trauma"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "Hit head on falling shelf; on warfarin; mildly confused.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  },
+  {
+    "patient_id": "P012",
+    "walking": false,
+    "age": 6,
+    "special_markers": [
+      "child_under_8"
+    ],
+    "preg_symptoms": [],
+    "breathing_status": "normal",
+    "resp_rate": 28,
+    "pulse_radial": "strong",
+    "mental_status": "alert",
+    "pain_response": "pain",
+    "injury_types": [
+      "fracture"
+    ],
+    "burn_location": [],
+    "airway_signs": [],
+    "entrapment_min": null,
+    "notes": "6yo, closed tib/fib fracture.",
+    "gps": [
+      35.4425,
+      139.633
+    ]
+  }
+]

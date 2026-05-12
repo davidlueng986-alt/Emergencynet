@@ -1,0 +1,8 @@
+gradio>=4.36
+shapely>=2.0
+chromadb>=0.5
+sentence-transformers>=2.7
+pypdf>=4.0
+meshtastic>=2.5
+pyserial>=3.5
+pytest>=8.0

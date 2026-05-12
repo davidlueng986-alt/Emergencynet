@@ -1,0 +1,82 @@
+{
+  "type": "FeatureCollection",
+  "name": "EmergencyNet demo hazard zones",
+  "metadata": {
+    "note": "Demo polygons placed near a generic open coordinate (Yokohama waterfront, JP). REPLACE THIS FILE with your real test area before live demo filming.",
+    "schema_version": 1
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_type": "ZONE_CHEM",
+        "label": "Chemical spill perimeter (demo)",
+        "color": "#ff7043"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [139.6300, 35.4400],
+          [139.6360, 35.4400],
+          [139.6360, 35.4450],
+          [139.6300, 35.4450],
+          [139.6300, 35.4400]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_type": "ZONE_QUAKE",
+        "label": "Earthquake aftershock corridor (demo)",
+        "color": "#ffa726"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [139.6360, 35.4400],
+          [139.6450, 35.4400],
+          [139.6450, 35.4470],
+          [139.6360, 35.4470],
+          [139.6360, 35.4400]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_type": "ZONE_STRUCT",
+        "label": "Structural collapse zone (demo)",
+        "color": "#8d6e63"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [139.6320, 35.4450],
+          [139.6380, 35.4450],
+          [139.6380, 35.4500],
+          [139.6320, 35.4500],
+          [139.6320, 35.4450]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_type": "ZONE_FLOOD",
+        "label": "Flood / standing water (demo)",
+        "color": "#42a5f5"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [139.6280, 35.4380],
+          [139.6320, 35.4380],
+          [139.6320, 35.4420],
+          [139.6280, 35.4420],
+          [139.6280, 35.4380]
+        ]]
+      }
+    }
+  ]
+}
